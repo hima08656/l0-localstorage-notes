@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L0 - Save and Load User Notes</title>
+    <style>
+        /* Minimal styling for readability */
+        
+        body {
+            font-family: sans-serif;
+            margin: 24px;
+        }
+        
+        .box {
+            max-width: 640px;
+            border: 1px solid #ccc;
+            padding: 16px;
+            border-radius: 8px;
+        }
+        
+        textarea {
+            width: 100%;
+            min-height: 160px;
+            padding: 8px;
+        }
+        
+        .actions {
+            margin-top: 12px;
+            display: flex;
+            gap: 8px;
+        }
+        
+        .msg {
+            margin-top: 8px;
+            color: #444;
+            font-size: 14px;
+        }
+        
+        .error {
+            color: #b00020;
+        }
+        
+        .success {
+            color: #0a7c0a;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>L0 - Save and Load User Notes</h1>
+
+    <div class="box">
+        <label for="notesArea"><strong>Notes:</strong></label>
+        <textarea id="notesArea" placeholder="Type your notes here..."></textarea>
+
+        <div class="actions">
+            <button id="saveBtn">Save Notes</button>
+            <button id="loadBtn">Load Notes</button>
+            <button id="clearBtn">Clear Notes</button>
+        </div>
+
+        <div id="message" class="msg" aria-live="polite"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
